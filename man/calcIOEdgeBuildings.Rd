@@ -6,7 +6,8 @@
 \usage{
 calcIOEdgeBuildings(
   subtype = c("output_EDGE", "output_EDGE_buildings"),
-  ieaVersion = c("default", "latest")
+  ieaVersion = c("default", "latest"),
+  uniteBuildings = TRUE
 )
 }
 \arguments{
@@ -14,6 +15,10 @@ calcIOEdgeBuildings(
 
 \item{ieaVersion}{Release version of IEA data, either 'default'
 (vetted and used in REMIND) or 'latest'.}
+
+\item{uniteBuildings}{Logical. If TRUE (default), aggregate over building
+types (residential and commercial). If FALSE, keep building types separate
+with an additional "type" dimension (res, com).}
 }
 \value{
 IEA data as MAgPIE object aggregated to country level
